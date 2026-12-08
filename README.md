@@ -4,6 +4,8 @@ A [Claude](https://claude.ai) skill that walks you through a **KonMari-style dig
 
 > **Does it spark joy?** (Or at least: does it earn its place by being genuinely useful?)
 
+![What Digital KonMari does: 7 categories, a 4-step loop for each, and safety rules](assets/digital-konmari.png)
+
 ## Why
 
 Most of us never chose to spend hours a day on our phones. The apps, badges and newsletters just piled up. Marie Kondo's method works on a closet because it makes you decide what to *keep* instead of what to throw out. It turns out it works on a phone too.
